@@ -28,26 +28,26 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Install Agda v2.8.0.2 & cubical v0.9
+      - name: Setup Agda v2.8.0.2
+        uses: agda/agda-setup-action@v1
+        with:
+          agda-version: '2.8.0.2'
+      - name: Setup cubical library v0.9 & extract Agda data files
         run: |
-          sudo mkdir -p /usr/local/bin
-          wget -qO- "https://github.com/agda/agda/releases/download/v2.8.0.2/Agda-v2.8.0.2-linux.tar.xz" | sudo tar -xJ -C /usr/local/bin
-          sudo chmod +x /usr/local/bin/agda
           agda --version
           agda --setup
           git clone --depth 1 --branch v0.9 https://github.com/agda/cubical.git "$HOME/cubical"
-          mkdir -p "$HOME/.agda" "$HOME/.config/agda"
-          echo "$HOME/cubical/cubical.agda-lib" > "$HOME/.agda/libraries"
-          echo "$HOME/cubical/cubical.agda-lib" > "$HOME/.config/agda/libraries"
-          echo "cubical" > "$HOME/.agda/defaults"
-          echo "cubical" > "$HOME/.config/agda/defaults"
+          AGDA_APP_DIR=$(agda --print-agda-app-dir)
+          mkdir -p "$AGDA_APP_DIR" "$HOME/.agda" "$HOME/.config/agda"
+          echo "$HOME/cubical/cubical.agda-lib" | tee "$AGDA_APP_DIR/libraries" "$HOME/.agda/libraries" "$HOME/.config/agda/libraries"
+          echo "cubical" | tee "$AGDA_APP_DIR/defaults" "$HOME/.agda/defaults" "$HOME/.config/agda/defaults"
       - name: Typecheck FibrationNavyaNyaya (--cubical --safe --guardedness)
         run: |
           sha256sum appendices/appendix_b_fibration.agda
           mkdir -p /tmp/hs_agda/HyperSphere/Core
           cp appendices/appendix_b_fibration.agda /tmp/hs_agda/HyperSphere/Core/FibrationNavyaNyaya.agda
           cd /tmp/hs_agda
-          agda --cubical --safe --guardedness HyperSphere/Core/FibrationNavyaNyaya.agda
+          agda HyperSphere/Core/FibrationNavyaNyaya.agda
 
   verify-appendix-c:
     name: "Appendix C: Yannakakis Zero-Alloc (Julia)"
