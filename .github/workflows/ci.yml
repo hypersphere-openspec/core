@@ -23,7 +23,7 @@ jobs:
           sha256sum appendices/appendix_a_karaka_csp.py
           python3 appendices/appendix_a_karaka_csp.py
 
-verify-appendix-b:
+  verify-appendix-b:
     name: "Appendix B: Cubical Agda (--safe)"
     runs-on: ubuntu-latest
     steps:
