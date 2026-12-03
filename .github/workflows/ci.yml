@@ -23,18 +23,17 @@ jobs:
           sha256sum appendices/appendix_a_karaka_csp.py
           python3 appendices/appendix_a_karaka_csp.py
 
-  verify-appendix-b:
+verify-appendix-b:
     name: "Appendix B: Cubical Agda (--safe)"
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Install Agda v2.8.0.2 & cubical v0.9
+      - name: Setup Agda v2.8.0.2
+        uses: agda/agda-setup-action@v1
+        with:
+          agda-version: '2.8.0.2'
+      - name: Setup cubical library v0.9
         run: |
-          sudo mkdir -p /usr/local/bin
-          wget -qO- "https://github.com/agda/agda/releases/download/v2.8.0.2/Agda-v2.8.0.2-linux.tar.xz" | sudo tar -xJ -C /usr/local/bin
-          sudo chmod +x /usr/local/bin/agda
-          agda --version
-          agda --setup
           git clone --depth 1 --branch v0.9 https://github.com/agda/cubical.git "$HOME/cubical"
           mkdir -p "$HOME/.agda" "$HOME/.config/agda"
           echo "$HOME/cubical/cubical.agda-lib" > "$HOME/.agda/libraries"
