@@ -1,0 +1,46 @@
+# Local-only release checks and deferred donation add-ons (NEVER commit)
+local_only_pc/
+donate_addon/
+
+# Cryptographic keys, secrets, and environment files
+*.key
+*.pem
+*.dat
+*.sec
+*.priv
+*.env
+.env
+.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+.pytest_cache/
+*.log
+
+# Agda
+*.agdai
+_build/
+
+# Julia
+*.jl.*.cov
+*.jl.mem
+
+# Jekyll / GitHub Pages
+_site/
+.sass-cache/
+.jekyll-cache/
+.jekyll-metadata
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo

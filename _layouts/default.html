@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{% if page.title %}{{ page.title }} · {{ site.title }}{% else %}{{ site.title }}{% endif %}</title>
+  <meta name="description" content="{{ site.description }}">
+  <link rel="stylesheet" href="{{ '/docs/assets/style.css' | relative_url }}">
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['$', '$'], ['\\(', '\\)']],
+        displayMath: [['$$', '$$'], ['\\[', '\\]']],
+        processEscapes: true
+      },
+      options: {
+        skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']
+      }
+    };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-inner">
+      <a class="brand" href="{{ '/' | relative_url }}">HyperSphere OpenSpec</a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="{{ '/' | relative_url }}">Overview</a>
+        <a href="{{ '/docs/' | relative_url }}">Portal</a>
+        <a href="{{ '/docs/explainer.html' | relative_url }}">Explainer</a>
+        <a href="{{ '/docs/ECOSYSTEM_AND_SPHERES.html' | relative_url }}">Ecosystem &amp; Spheres</a>
+        <a href="{{ '/docs/ARCHITECTURE_OVERVIEW.html' | relative_url }}">Architecture</a>
+        <a href="{{ '/docs/verify.html' | relative_url }}">Verify</a>
+        <a href="{{ '/ROADMAP.html' | relative_url }}">Roadmap</a>
+        <!-- DONATE_MENU_PLACEHOLDER: <a href="{{ '/docs/donate.html' | relative_url }}">Support</a> -->
+        <a class="repo-link" href="https://github.com/hypersphere-openspec/core" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    {{ content }}
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>
+        <strong>HyperSphere OpenSpec v1.0.0</strong> · Software &amp; Formal Core:
+        <a href="{{ '/LICENSE' | relative_url }}">Apache 2.0</a> ·
+        Physical Architectures (SKPU &amp; D2NN): Patents Pending (see <a href="{{ '/NOTICE' | relative_url }}">NOTICE</a>).
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

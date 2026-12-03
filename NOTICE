@@ -1,0 +1,63 @@
+HyperSphere OpenSpec
+Copyright 2026 Alexander A. Lovygin (legal name for patent filings: Oleksandr Oleksandrovych Lovyhin)
+ORCID: 0009-0003-3621-3059
+Repository: https://github.com/hypersphere-openspec
+
+1. ATTRIBUTION AND AUTHOR IDENTITY
+This project is authored by Alexander A. Lovygin (inventor of record for patent
+filings: Oleksandr Lovyhin / Oleksandr Oleksandrovych Lovyhin). The canonical
+ORCID record above links both name variants for academic attribution, software
+licensing, and patent prosecution disclosures (including 37 C.F.R. § 1.56 /
+35 U.S.C. § 102(b)(1)(A)).
+
+2. SCOPE OF SOFTWARE LICENSING (APACHE LICENSE, VERSION 2.0)
+Unless explicitly stated otherwise in individual files or subdirectories, the
+HyperSphere OpenSpec interface specifications and reference software
+implementations—including:
+  - Pāṇinian 3-CTRS & Kāraka-CSP verification harness (Appendix A),
+  - Navya-Nyāya & Cubical Agda core TCB module (Appendix B), and
+  - Alpha-acyclic Yannakakis Julia execution engine (Appendix C)—
+are licensed under the Apache License, Version 2.0 (see the LICENSE file).
+
+3. EXCLUSION OF WAVE-OPTICAL / HARDWARE SIMULATORS AND PATENTS PENDING NOTICE
+The wave-optical angular-spectrum simulator (Appendix D) and any accompanying
+circuit/photonic hardware verification harnesses or layouts are NOT licensed
+under the Apache License, Version 2.0; Appendix D is made available strictly for
+non-commercial academic verification and scientific reproducibility of the
+accompanying manuscript.
+
+PATENTS PENDING:
+The physical circuit architectures, semiconductor arrays, readout and
+metastability-recovery circuits, and all-optical recirculating diffractive
+metasurface processor topologies described in the HyperSphere OpenSpec
+manuscript are the subject of separate priority patent applications filed prior
+to public release:
+
+  (a) Spatial Knowledge Processing Unit (SKPU):
+      "Complementary Differential In-Memory Computing Cell, Spatial Knowledge
+      Processor Array, and Deterministic Predicate Discrimination Circuit with
+      Ground Bounce Cancellation"
+      Jurisdiction: Ukrainian National Office for Intellectual Property and
+      Innovations (UKRNOIVI / УКРНОІВІ)
+      Application No.: a202607324
+      Priority Filing Date (T0): 2026-12-02
+
+  (b) All-Optical Recirculating Diffractive Inference Coprocessor (D2NN):
+      "All-Optical Recirculating Diffractive Inference Coprocessor with
+      Suppression of Two-Photon Absorption, Dual-Mechanism Angular Beam
+      Dumping, and Spatial-Rank-Preserving Relay"
+      Jurisdiction: Ukrainian National Office for Intellectual Property and
+      Innovations (UKRNOIVI / УКРНОІВІ)
+      Application No.: a202607325
+      Priority Filing Date (T0): 2026-12-02
+
+NO HARDWARE FABRICATION LICENSE:
+Nothing in this repository, the HyperSphere OpenSpec specification, or the
+Apache License, Version 2.0 software grant shall be construed as granting—by
+implication, estoppel, exhaustion, or otherwise—any license or right to make,
+have made, fabricate, practice, use, offer to sell, sell, or import any physical
+integrated circuit, ReRAM/FeFET/PCM/MRAM/ROM hardware array, photonic
+metasurface, optical processor apparatus, or manufacturing process claimed in
+the pending patent applications listed above or any PCT / national-phase
+counterparts thereof. Commercial or industrial hardware implementation requires
+a separate written patent license from the patent owner.

@@ -1,0 +1,30 @@
+title: "HyperSphere OpenSpec"
+description: "Deterministic Neurosymbolic Intelligence, Cross-Science Synthesis, and Light-Speed Physical Computing"
+url: "https://hypersphere-openspec.github.io"
+baseurl: "/core"
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+
+plugins:
+  - jekyll-relative-links
+  - jekyll-optional-front-matter
+  - jekyll-readme-index
+
+relative_links:
+  enabled: true
+  collections: true
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: "default"
+
+exclude:
+  - local_only_pc
+  - donate_addon
+  - Gemfile
+  - Gemfile.lock

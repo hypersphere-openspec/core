@@ -1,0 +1,83 @@
+name: HyperSphere OpenSpec Verification CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  verify-appendix-a:
+    name: "Appendix A: Karaka-CSP (Python/SciPy)"
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install dependencies
+        run: python -m pip install --upgrade pip numpy scipy
+      - name: Verify Appendix A
+        run: |
+          sha256sum appendices/appendix_a_karaka_csp.py
+          python3 appendices/appendix_a_karaka_csp.py
+
+  verify-appendix-b:
+    name: "Appendix B: Cubical Agda (--safe)"
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Agda v2.8.0.2 & cubical v0.9
+        run: |
+          sudo mkdir -p /usr/local/bin
+          wget -qO- "https://github.com/agda/agda/releases/download/v2.8.0.2/Agda-v2.8.0.2-linux.tar.xz" | sudo tar -xJ -C /usr/local/bin
+          sudo chmod +x /usr/local/bin/agda
+          agda --version
+          agda --setup
+          git clone --depth 1 --branch v0.9 https://github.com/agda/cubical.git "$HOME/cubical"
+          mkdir -p "$HOME/.agda" "$HOME/.config/agda"
+          echo "$HOME/cubical/cubical.agda-lib" > "$HOME/.agda/libraries"
+          echo "$HOME/cubical/cubical.agda-lib" > "$HOME/.config/agda/libraries"
+          echo "cubical" > "$HOME/.agda/defaults"
+          echo "cubical" > "$HOME/.config/agda/defaults"
+      - name: Typecheck FibrationNavyaNyaya (--cubical --safe --guardedness)
+        run: |
+          sha256sum appendices/appendix_b_fibration.agda
+          mkdir -p /tmp/hs_agda/HyperSphere/Core
+          cp appendices/appendix_b_fibration.agda /tmp/hs_agda/HyperSphere/Core/FibrationNavyaNyaya.agda
+          cd /tmp/hs_agda
+          agda --cubical --safe --guardedness HyperSphere/Core/FibrationNavyaNyaya.agda
+
+  verify-appendix-c:
+    name: "Appendix C: Yannakakis Zero-Alloc (Julia)"
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: julia-actions/setup-julia@v2
+        with:
+          version: "1.12"
+      - name: Install BenchmarkTools
+        run: julia -e 'using Pkg; Pkg.add("BenchmarkTools"); using BenchmarkTools'
+      - name: Run Appendix C benchmark & correctness assertions
+        run: |
+          sha256sum appendices/appendix_c_yannakakis.jl
+          julia appendices/appendix_c_yannakakis.jl
+
+  verify-appendix-d:
+    name: "Appendix D: D2NN ASM Wave Optics (PyTorch CPU)"
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install PyTorch CPU & NumPy
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install numpy
+      - name: Run Appendix D simulation
+        run: |
+          sha256sum appendices/appendix_d_d2nn_asm.py
+          python3 appendices/appendix_d_d2nn_asm.py

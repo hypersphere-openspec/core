@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use HyperSphere OpenSpec, formal proofs, or verification artifacts, please cite this work as below."
+title: "HyperSphere OpenSpec"
+type: software
+version: "1.0.0"
+date-released: "2026-12-04"
+license: Apache-2.0
+repository-code: "https://github.com/hypersphere-openspec/core"
+url: "https://hypersphere-openspec.github.io/core/"
+authors:
+  - family-names: "Lovygin"
+    given-names: "Alexander A."
+    orcid: "https://orcid.org/0009-0003-3621-3059"
+keywords:
+  - neuro-symbolic AI
+  - cubical type theory
+  - Agda
+  - Navya-Nyaya
+  - Karaka-CSP
+  - Yannakakis algorithm
+  - diffractive deep neural networks
+# After Zenodo mints a DOI for v1.0.0, uncomment and fill in:
+# doi: "10.5281/zenodo.XXXXXXX"
