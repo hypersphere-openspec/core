@@ -1,0 +1,28 @@
+name: "Research Challenge Contribution"
+description: "Submit a solution, proof, or benchmark for a challenge in docs/OPEN_CHALLENGES.md"
+title: "[CHALLENGE]: "
+labels: ["research-challenge", "community-contribution"]
+body:
+  - type: markdown
+    attributes:
+      value: "Thank you for contributing to the open scientific foundation of HyperSphere!"
+  - type: input
+    id: challenge_id
+    attributes:
+      label: "Challenge ID"
+      description: "e.g., Challenge 1.1 (agda-d-inf) or Challenge 3.2 (db-benchmarks)"
+      placeholder: "Challenge X.Y"
+    validations:
+      required: true
+  - type: textarea
+    id: solution_summary
+    attributes:
+      label: "Summary of Proposed Solution / Proof / Benchmark"
+      description: "Describe your formalization, algorithmic extension, or simulation findings."
+    validations:
+      required: true
+  - type: input
+    id: artifact_url
+    attributes:
+      label: "Link to Pull Request, Branch, or Preprint"
+      placeholder: "https://github.com/... or DOI"

@@ -1,0 +1,41 @@
+# ==============================================================================
+# HyperSphere Domain Sphere — Classical Syllogism Example (Pañcāvayava)
+# Locus: Parvata (Mountain) | Hetu: Dhūma (Smoke) | Sādhya: Vahni (Fire)
+# ==============================================================================
+schema_version: "1.0.0"
+sphere_id: "sphere.classical.parvata"
+domain: "epistemology.classical"
+hypertree_width: 1
+
+predicates:
+  - id: "Dhuma"
+    relation: "Samyoga"
+    delimiters:
+      dharma: ["combustion_byproduct"]
+      desa: "terrestrial"
+      kala: "present"
+
+  - id: "Vahni"
+    relation: "Samyoga"
+    delimiters:
+      dharma: ["combustion_heat"]
+      desa: "terrestrial"
+      kala: "present"
+
+pervasions:
+  - id: "vyapti_dhuma_vahni"
+    hetu: "Dhuma"
+    sadhya: "Vahni"
+    relation_hetu: "Samyoga"
+    relation_sadhya: "Samyoga"
+    witnesses:
+      prasiddha_hetu: "Mahanasa"      # Kitchen hearth (positive co-occurrence)
+      prasiddha_sadhya: "Mahanasa"
+      prasiddha_pratiyogin: "Hrada"   # Lake (verifiable absence of fire)
+    status: "verified"
+
+instances:
+  - locus: "Parvata"
+    observed_hetu: "Dhuma"
+    target_sadhya: "Vahni"
+    proof_target: "Nigamana"

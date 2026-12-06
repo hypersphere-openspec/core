@@ -1,5 +1,11 @@
 <div align="center" markdown="1">
 
+[![Preprint DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24805150.svg)](https://doi.org/10.5281/zenodo.24805150)
+[![Code DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24804998.svg)](https://doi.org/10.5281/zenodo.24804998)
+[![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
+[![CI](https://github.com/hypersphere-openspec/core/actions/workflows/ci.yml/badge.svg)](https://github.com/hypersphere-openspec/core/actions/workflows/ci.yml)
+
+
 # HyperSphere OpenSpec
 
 **Deterministic Neurosymbolic Intelligence, Cross-Science Synthesis, and Light-Speed Physical Computing**
@@ -149,6 +155,20 @@ HyperSphere is developed openly around a **frozen invariant formal core** and **
 </details>
 
 ---
+
+### Citation
+
+If you use HyperSphere OpenSpec in academic research, please cite our specification:
+
+```bibtex
+@article{lovygin2026hypersphere,
+  title     = {{HyperSphere OpenSpec}: A Deterministic Neurosymbolic {AI} and Universal Knowledge Architecture with Co-Designed Silicon ({SKPU}) and Photonic ({D2NN}) Processors},
+  author    = {Lovygin, Alexander A.},
+  journal   = {Preprint},
+  year      = {2026},
+  doi       = {10.5281/zenodo.24805150},
+  url       = {https://github.com/hypersphere-openspec/core}
+}
 
 ## Citation & Legal Boundary
 

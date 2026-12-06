@@ -1,0 +1,23 @@
+name: "Formal Proof Soundness or Bug Report"
+description: "Report a discrepancy in Agda proofs, Julia join runtime, or CSP solvers"
+title: "[SOUNDNESS]: "
+labels: ["soundness-report", "bug"]
+body:
+  - type: dropdown
+    id: component
+    attributes:
+      label: "Affected Subsystem"
+      options:
+        - "Appendix B: Cubical Agda Formal Kernel"
+        - "Appendix A: Kāraka-CSP Uniqueness Harness"
+        - "Appendix C: Julia Yannakakis Runtime"
+        - "Appendix D: Single-Pass D2NN Wave Simulator"
+        - "Documentation / Specification Text"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: "Observed Discrepancy & Reproduction Steps"
+    validations:
+      required: true

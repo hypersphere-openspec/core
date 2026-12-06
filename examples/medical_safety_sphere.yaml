@@ -1,0 +1,37 @@
+# ==============================================================================
+# HyperSphere Domain Sphere Template — Biomedical Safety Interaction
+# Demonstrates 6-role Kāraka framing, Avacchedaka delimiters, and Bādha blocking
+# ==============================================================================
+schema_version: "1.0.0"
+sphere_id: "sphere.biomed.drug_interaction_safety"
+domain: "pharmacology.cardiovascular"
+hypertree_width: 1
+
+karaka_frame:
+  kartr: "AgentDrug"            # Actor: Administered pharmaceutical agent
+  karman: "TargetReceptor"      # Patient/Object: Biological receptor
+  karana: "BiochemicalPathway"  # Instrument: Mechanism of action
+  sampradana: "TargetTissue"    # Destination: Organ system
+  apadana: "BaselineState"      # Source condition: Pre-treatment diagnostic
+  adhikarana: "CellularLocus"   # Locus: Extracellular or membrane matrix
+
+invariable_rules:
+  - rule_id: "qt_prolongation_risk"
+    hetu: "CYP3A4_Inhibition"
+    sadhya: "Arrhythmia_Risk_Elevation"
+    delimiters:
+      dharma: ["concomitant_herg_blocker"]
+      temporal_window: "0-24h"
+      dosage_threshold_mg: 50
+    witnesses:
+      prasiddha_hetu: "CaseCohort_Alpha"
+      prasiddha_sadhya: "CaseCohort_Alpha"
+      prasiddha_pratiyogin: "ControlCohort_Beta" # Safe control absent condition
+    pratibandhaka_barriers:
+      badha_condition: "AbsenceOfArrhythmia_GeneVariantNegative"
+      satpratipaksa_sign: "ProtectiveMetabolizerPhenotype"
+
+inference_target:
+  locus: "PatientRecord_X01"
+  query: "Evaluate(Arrhythmia_Risk_Elevation)"
+  expected_outcome: "Deterministic_Derivation_Or_LCWA_Abhava"

@@ -1,0 +1,24 @@
+name: "Domain Knowledge Sphere Proposal"
+description: "Propose or contribute a new verified domain knowledge sphere (e.g., medicine, physics, law)"
+title: "[SPHERE]: "
+labels: ["domain-sphere", "knowledge-commons"]
+body:
+  - type: input
+    id: domain_name
+    attributes:
+      label: "Domain Field"
+      placeholder: "e.g., Clinical Pharmacology, Quantum Optics, Contract Law"
+    validations:
+      required: true
+  - type: textarea
+    id: sphere_description
+    attributes:
+      label: "Description of Invariants & Scope"
+      description: "What entities, relation types, and delimiting conditions (Avacchedaka) are modeled?"
+    validations:
+      required: true
+  - type: textarea
+    id: example_snippet
+    attributes:
+      label: "Example YAML Snippet (Optional)"
+      description: "Paste a minimal YAML snippet based on examples/medical_safety_sphere.yaml"
