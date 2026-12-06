@@ -1,7 +1,7 @@
 <div align="center" markdown="1">
 
-[![Preprint DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24805150.svg)](https://doi.org/10.5281/zenodo.24805150)
-[![Code DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24804998.svg)](https://doi.org/10.5281/zenodo.24804998)
+[![Preprint DOI](https://img.shields.io/badge/Preprint_DOI-10.5281%2Fzenodo.24805150-blue.svg?logo=zenodo)](https://doi.org/10.5281/zenodo.24805150)
+[![Code DOI](https://img.shields.io/badge/Code_DOI-10.5281%2Fzenodo.24804998-blue.svg?logo=zenodo)](https://doi.org/10.5281/zenodo.24804998)
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 [![CI](https://github.com/hypersphere-openspec/core/actions/workflows/ci.yml/badge.svg)](https://github.com/hypersphere-openspec/core/actions/workflows/ci.yml)
 
@@ -77,7 +77,7 @@ Human knowledge is trapped in isolated silos—physics, chemistry, molecular bio
                                     + optional TRL 3 SKPU (2T2R) & D2NN (AlN BIC) ceilings
 ```
 
-1. **Morphosemantics & Role Framing (`Pāṇini 3-CTRS` + `Kāraka-CSP`):** Generative Sanskrit morphosyntax is formalized as a terminating, confluent Deterministic 3-CTRS (*Paribhāṣā 38 + 55*, $\mathbf{TreeStem}$ conditioned DPO pushouts for `6.4.22`, unidirectional *Tripādī* `8.2.1`, measure $\Phi \in \mathbb{N}^5$). Inverse parsing factorizes into $\operatorname{WFST}_ {\text{siddha}}^{-1} \circ \operatorname{WFST}_ {\text{tripādī}}^{-1}$ ($W_ {\text{lattice}} \le 5$ target) plus a totally unimodular `Kāraka-CSP` solver running in $\mathcal{O}(L + N_ {\text{words}}^3)$ ($\mathcal{O}(L)$ on bounded-capacity clauses)—acting as a universal six-role interface that requires **no Sanskrit knowledge** from end users.
+1. **Morphosemantics & Role Framing (`Pāṇini 3-CTRS` + `Kāraka-CSP`):** Generative Sanskrit morphosyntax is formalized as a terminating, confluent Deterministic 3-CTRS (*Paribhāṣā 38 + 55*, $\mathbf{TreeStem}$ conditioned DPO pushouts for `6.4.22`, unidirectional *Tripādī* `8.2.1`, measure $\Phi \in \mathbb{N}^5$). Inverse parsing factorizes into $\mathrm{WFST}_ {\text{siddha}}^{-1} \circ \mathrm{WFST}_ {\text{tripādī}}^{-1}$ ($W_ {\text{lattice}} \le 5$ target) plus a totally unimodular `Kāraka-CSP` solver running in $\mathcal{O}(L + N_ {\text{words}}^3)$ ($\mathcal{O}(L)$ on bounded-capacity clauses)—acting as a universal six-role interface that requires **no Sanskrit knowledge** from end users.
 2. **Intensional Epistemology (`Navya-Nyāya`):** Gaṅgeśa's *Siddhānta-lakṣaṇa Vyāpti* enforces constructive existential witnesses (`PrasiddhaHetu`, `PrasiddhaSādhya`, `PrasiddhaPratiyogin`), eliminates vacuous rules, treats negation (`Abhāva`) as a first-class typed record under LCWA semantics, and prunes refuted branches via stratified instance-level `Pratibandhaka` (*Bādha* / *Satpratipakṣa*) masks without breaking $\alpha$-acyclicity.
 3. **Topological Bytecode (`Cubical Agda TCB`):** Predication is modeled as a Grothendieck fibration over contextualized loci $\mathcal{B}$ with `isProp` fibers (preventing univalence from collapsing locus and property), lifting five-membered *Pañcāvayava* inference into path-invariant 2D Kan squares verified offline in `--safe` Cubical Agda—never adding proof-assistant latency to runtime queries.
 4. **Software-First Execution on Commodity Hardware (`hw = 1`):** No custom silicon or optics is required to run HyperSphere. Compiled $\alpha$-acyclic join trees execute deterministically via two-pass Yannakakis semi-join reduction on everyday laptops, workstations, and servers—achieving **`10.04 ms`** with **`0 bytes` of heap allocations** over **`1.3M` facts** in Julia on a standard Xeon CPU.
