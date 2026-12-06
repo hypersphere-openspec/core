@@ -19,6 +19,10 @@
 
 </div>
 
+> [!NOTE]
+> 🌐 **Live Documentation & Interactive Portal:**  
+> Читайте интерактивную версию спецификации со всеми стилями и схемами на **[hypersphere-openspec.github.io/core](https://hypersphere-openspec.github.io/core/)**
+
 ---
 
 ## Why HyperSphere?
@@ -52,7 +56,7 @@ The name **HyperSphere** captures both its collaborative ecosystem and its mathe
 Human knowledge is trapped in isolated silos—physics, chemistry, molecular biology, materials science, and medicine rarely speak a shared formal language, even though major breakthroughs emerge **at their intersections**. HyperSphere turns cross-disciplinary synthesis into a structured computational process:
 
 1. **A Common Algebraic Language Across Disciplines ($\text{Kāraka} + \mathcal{D}_ \infty$):** Every scientific sphere maps onto a unified six-role $n$-ary predicate interface and a bounded join-semilattice of intensional delimiters ($\mathcal{D}_ \infty$). When merging heterogeneous spheres ($\mathcal{S}_ {\text{physics}} \oplus \mathcal{S}_ {\text{biology}} \oplus \mathcal{S}_ {\text{chemistry}}$), delimiter joins ($\alpha_ 1 \sqcup \alpha_ 2$) automatically reject incompatible regimes ($\to \top$), while compatible sections glue coherently via the sheaf protocol $\mathcal{F} : \mathbf{Open}(\mathcal{X})^{\text{op}} \to \mathbf{HyperGraph}$.
-2. **Deep Cross-Domain Reasoning in Linear Time ($\mathsf{hw} = 1$):** Connecting facts across layered scientific hierarchies ordinarily triggers the Cheeseman constraint phase transition and an $\mathcal{O}(2^n)$ search explosion. Context Slicing (Lemma 3) factors cross-branch qualifiers out of equijoin keys, preserving $\alpha$-acyclicity ( $\operatorname{GYO} = (\emptyset, \emptyset)$ ) and unitary hypertree width ($\mathsf{hw} = 1$). Multi-hop inference across stacked scientific spheres executes in **strictly linear Word-RAM time** $\mathcal{O}(m \cdot \lvert \mathcal{E} \rvert \cdot d_ {\max})$.
+2. **Deep Cross-Domain Reasoning in Linear Time ($\mathsf{hw} = 1$):** Connecting facts across layered scientific hierarchies ordinarily triggers the Cheeseman constraint phase transition and an $\mathcal{O}(2^n)$ search explosion. Context Slicing (Lemma 3) factors cross-branch qualifiers out of equijoin keys, preserving $\alpha$-acyclicity $(\operatorname{GYO} = (\emptyset, \emptyset))$ and unitary hypertree width ($\mathsf{hw} = 1$). Multi-hop inference across stacked scientific spheres executes in **strictly linear Word-RAM time** $\mathcal{O}(m \cdot \lvert \mathcal{E} \rvert \cdot d_ {\max})$.
 3. **Bridging Unknown Gaps via Open-Box Filling ($\mathsf{hcomp}(\partial\mathbf{Box})$ — Protocol Extension):** When verified spheres from multiple disciplines surround an unsolved problem, their established laws form the known walls of a multidimensional **open cubical boundary $\partial(\mathbf{Box})$**. As an architectural protocol extension beyond the mechanized `--safe` kernel, filling $\partial(\mathbf{Box})$ via $\mathsf{hcomp}$ synthesizes admissible candidate bridges and isolates competing hypotheses into decisive falsifiable experiments (*experimentum crucis*). Once experimentally confirmed, each verified bridge closes the boundary into a new invariant—systematically generating new scientific knowledge atop existing disciplines.
 
 ---
