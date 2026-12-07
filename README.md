@@ -173,6 +173,7 @@ If you use HyperSphere OpenSpec in academic research, please cite our specificat
   doi       = {10.5281/zenodo.24805150},
   url       = {https://github.com/hypersphere-openspec/core}
 }
+```
 
 ## Citation & Legal Boundary
 
